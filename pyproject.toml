@@ -1,0 +1,25 @@
+[project]
+name = "job_hunter_crew"
+version = "0.1.0"
+description = "job_hunter_crew using crewAI"
+authors = [{ name = "Your Name", email = "you@example.com" }]
+requires-python = ">=3.10,<3.14"
+dependencies = [
+    "crewai[litellm,tools]>=1.15.2,<2.0.0",
+    "pypdf>=6.14.2",
+]
+
+[project.scripts]
+job_hunter_crew = "job_hunter_crew.main:run"
+run_crew = "job_hunter_crew.main:run"
+train = "job_hunter_crew.main:train"
+replay = "job_hunter_crew.main:replay"
+test = "job_hunter_crew.main:test"
+run_with_trigger = "job_hunter_crew.main:run_with_trigger"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.crewai]
+type = "crew"
