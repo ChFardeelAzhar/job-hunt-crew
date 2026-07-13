@@ -4,7 +4,7 @@ import warnings
 from pathlib import Path
 from datetime import datetime
 from pypdf import PdfReader
-from job_hunter_crew.crew import JobHunterCrew
+from job_hunter_crew.crew import JobHunterCrew, should_retry_with_codex
 from job_hunter_crew.models.candidate_profile import CandidateProfile
 
 warnings.filterwarnings("ignore", category=SyntaxWarning, module="pysbd")
@@ -49,7 +49,14 @@ def run():
             "cv_text": cv_text
         }
 
-        JobHunterCrew().crew().kickoff(inputs=inputs)
+        try:
+            return JobHunterCrew(llm_provider="auto").crew().kickoff(inputs=inputs)
+        except Exception as openrouter_error:
+            if not should_retry_with_codex(openrouter_error):
+                raise
+
+            print("OpenRouter failed or is unavailable. Retrying with Codex auth...")
+            return JobHunterCrew(llm_provider="codex").crew().kickoff(inputs=inputs)
     except Exception as e:
         raise Exception(f"An error occurred while running the crew: {e}")
 

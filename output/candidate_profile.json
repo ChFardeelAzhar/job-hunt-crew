@@ -1,0 +1,91 @@
+**Candidate Profile**  
+
+**Name:** Farid Azhar  
+**Professional Title:** Software Engineer  
+**Location:** Lahore  
+**Contact Information:**  
+- Email: fardeelazhar82@gmail.com  
+- Phone: 923060962054  
+- GitHub: https://github.com/ChFaridAzhar  
+- LinkedIn: linkedin.com/in/farid-azhar-540a7033b  
+
+**Total Experience:** 1+ year (as stated in the summary)  
+
+**Education:**  
+- **BS (Software Engineering)**  
+  - **Virtual University of Pakistan**  
+  - **2025 - 2029** *(Note: Dates appear inconsistent with current timeline; likely a typo)*  
+
+**Certifications:**  
+- Not explicitly mentioned in the CV.  
+
+**Technical Skills:**  
+- **Programming Languages:** Kotlin, XML  
+- **UI/UX Frameworks:** Jetpack Compose, Material Design 3  
+- **Architecture Patterns:** Clean Architecture, MVVM, Multi-Module Architecture  
+- **Dependency Injection:** Dagger Hilt  
+- **Databases:** Room Database, Firebase Realtime Database, Firestore, Supabase  
+- **Networking:** Retrofit, GraphQL (Apollo Client), REST APIs  
+- **Tools:** Gradle, Git, GitHub, Flow, Navigation Component, Deep Linking, Coroutines  
+- **Analytics & Authentication:** Firebase Analytics, Firebase Authentication, Google Sign-In  
+- **Feature Management:** Feature Flags  
+- **Real-Time Features:** Firestore Realtime Database, Firebase Cloud Messaging  
+
+**Soft Skills:**  
+- Not explicitly mentioned in the CV.  
+
+**Work Experience:**  
+- **Android Developer**  
+  - **Dev Entity**  
+  - **March 2025 - Present**  
+  - **Key Achievements:**  
+    - Contributed to a production Android app serving thousands of users across retail, food delivery, beauty, and pharmacy verticals.  
+    - Implemented modular architecture with 25+ feature modules using Clean Architecture and MVVM.  
+    - Integrated GraphQL APIs via Apollo Client for efficient data fetching and caching.  
+    - Developed responsive UI components using Jetpack Compose and XML layouts.  
+    - Utilized Dagger Hilt for dependency injection across multi-module projects.  
+    - Implemented real-time features like order tracking, live notifications, and dynamic content updates.  
+    - Collaborated on cart management and checkout flow optimizations.  
+    - Added analytics tracking and crash reporting for production monitoring.  
+
+**Projects:**  
+1. **Chatify**  
+   - **Tech Stack:** Kotlin, Jetpack Compose, MVVM, Dagger Hilt, Google’s Gemini API  
+   - **Features:** Sleek GPT-style UI, real-time conversational flows, AI-powered responses via Gemini API.  
+   - **GitHub:** https://github.com/ChFaridAzhar/Chatify  
+
+2. **News App**  
+   - **Tech Stack:** Kotlin, Jetpack Compose, Room Database, Dagger Hilt  
+   - **Features:** Responsive UI, seamless user experience, efficient data management with Room.  
+   - **GitHub:** https://github.com/ChFaridAzhar/News-Pulse  
+
+3. **Chat App**  
+   - **Tech Stack:** Kotlin, Jetpack Compose, Firebase Realtime Database, MVVM  
+   - **Features:** User authentication, custom UI blending Google Chat and WhatsApp elements, real-time messaging via Firebase.  
+   - **GitHub:** https://github.com/ChFaridAzhar/Sync-Up  
+
+**Strongest Areas:**  
+- Android Development (Kotlin, Jetpack Compose)  
+- Clean Architecture & MVVM Implementation  
+- GraphQL Integration (Apollo Client)  
+- Firebase Ecosystem (Realtime Database, Authentication, Analytics)  
+- UI/UX Design for Real-Time Applications  
+- Dependency Injection (Dagger Hilt)  
+- Multi-Module Architecture  
+
+**Suitable Job Titles:**  
+- Android Developer  
+- Mobile App Developer  
+- Kotlin Developer  
+- Software Engineer (Mobile)  
+- Full-Stack Developer (with Android focus)  
+
+**Missing or Unclear Information:**  
+- **Certifications:** None listed.  
+- **Soft Skills:** Not explicitly mentioned (e.g., teamwork, communication).  
+- **Education Dates:** 2025-2029 appears inconsistent with current timeline; likely a typo (e.g., 2020-2024).  
+- **Work Experience Timeline:** "March 2025 - Present" may be a typo (current year is 2023).  
+- **Languages:** Proficiency levels (e.g., "Proficient," "Advanced") are listed but not quantified.  
+
+---  
+*Note: All information is extracted verbatim from the CV. Inconsistencies (e.g., education dates) are highlighted as missing/unclear.*

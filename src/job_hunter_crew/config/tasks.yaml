@@ -23,13 +23,13 @@ analyze_cv_task:
     Do not invent any skill, experience, education or achievement
     that is not explicitly mentioned in the CV.
 
-    expected_output: >
+    Return only information supported by the CV.
+
+  expected_output: >
     A complete structured candidate profile containing:
     name, professional title, location, contact information,
     total experience, education, certifications, technical skills,
     soft skills, work experience, projects, strongest areas,
     suitable job titles and missing information.
-
-  Return only information supported by the CV.
 
   agent: cv_analyzer
